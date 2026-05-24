@@ -1,0 +1,40 @@
+[Config]
+Compilator.FileName=compile.bat
+Compilator.PSPar=c:\CH32FUN\myprojects\TinyBasROmicro TinyBasROmicro
+Compilator.Log=c:\CH32FUN\myprojects\TinyBasROmicro\error.log
+Compilator.DefaultDir=c:\CH32FUN\myprojects\TinyBasROmicro
+Compilator.SaveAll=1
+Compilator.Capture=0
+Compilator.CompileOnBackground=0
+Compilator.ProgSaveAll=0
+Compilator.ProgRunSelection=0
+Compilator.LogType=0
+Compilator.LogEncoding=0
+DefaultCP=0
+LogtoEnd=1
+DontOpen=0
+AbsolutePath=0
+FileFormat=0
+ProjectFilesOnly=0
+HTServer=localhost
+[Project tree]
+TinyBasROmicro
+	+Folder
+		TinyBasROmicro.c
+		charstable.h
+[Open project files]
+0=TinyBasROmicro.c
+1=charstable.h
+2=basprogfile.h
+[Selected Project Files]
+Main=
+Selected=TinyBasROmicro.c
+[TinyBasROmicro.c]
+TopLine=507
+Caret=42,21
+[charstable.h]
+TopLine=15
+Caret=48,39
+[basprogfile.h]
+TopLine=87
+Caret=1,129
